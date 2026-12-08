@@ -1,0 +1,29 @@
+{
+  "baseline_archive_sha256": "3e3febb1326688af11da6927473ea3cffaa1fa38adc6cd7fa542cd0dda53e17b",
+  "archive_sha256": "8a8fbac814ae669b7cab9837090e9b81321ad9ab205928d6afdad936df455bd5",
+  "board_geometry_footprints_pad_nets_and_schematic_wires_identical": true,
+  "positions": 139,
+  "assembled_per_board": 134,
+  "smt_per_board": 112,
+  "tht_per_board": 22,
+  "assembled_five_boards": 670,
+  "unique_assembled_lcsc_codes": 50,
+  "omit": [
+    "D4",
+    "R31",
+    "R55",
+    "R6",
+    "SW1"
+  ],
+  "native_and_purchasing_reference_sets_match": true,
+  "uart_buffers": {
+    "U11": "C23654",
+    "U12": "C891491",
+    "U12_pitch_mm": 0.95
+  },
+  "references": {
+    "new_buffer": "https://datasheet.lcsc.com/datasheet/pdf/66e9396bb87bea635c995bc7d47cb94a.pdf?productCode=C891491",
+    "new_buffer_catalog": "https://wmsc.lcsc.com/ftps/wm/product/detail?productCode=C891491"
+  },
+  "limits": "Offline archive, BOM and geometry checks only. Online ERC/DRC and hardware validation pending."
+}

@@ -11,5 +11,5 @@
   "all_library_references_valid": true,
   "canvas_parser_pass": true,
   "limits": "Parser validation only; editor display and ERC/DRC not tested.",
-  "archive_sha256": "3e3febb1326688af11da6927473ea3cffaa1fa38adc6cd7fa542cd0dda53e17b"
+  "archive_sha256": "8a8fbac814ae669b7cab9837090e9b81321ad9ab205928d6afdad936df455bd5"
 }
