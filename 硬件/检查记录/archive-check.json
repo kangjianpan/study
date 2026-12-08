@@ -52,5 +52,5 @@
   "cutout_copper_clearance_mm": 0.3,
   "cutout_copper_clearance_errors": 0,
   "limits": "Independent archive/copper/connectivity/geometry checks. Online editor display, official ERC/DRC, assembly and hardware tests remain pending.",
-  "sha256": "8a8fbac814ae669b7cab9837090e9b81321ad9ab205928d6afdad936df455bd5"
+  "sha256": "80712f959d73f7391dca4cb50d74bae5bf71c87fff5af97b59fca231b02b8e86"
 }
